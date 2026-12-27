@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="168" viewBox="0 0 148 168" fill="none" role="img" aria-label="Email — Write me">
+  <defs>
+    <linearGradient id="e-bg" x1="16" y1="8" x2="132" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2433"/>
+      <stop offset="1" stop-color="#0B1018"/>
+    </linearGradient>
+    <linearGradient id="e-glow" x1="42" y1="30" x2="106" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD2C8"/>
+      <stop offset="1" stop-color="#FF6B4A"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="140" height="160" rx="28" fill="url(#e-bg)"/>
+  <rect x="4.8" y="4.8" width="138.4" height="158.4" rx="27.2" stroke="#FF8A70" stroke-opacity="0.7" stroke-width="1.6"/>
+  <rect x="50" y="30" width="48" height="34" rx="8" stroke="url(#e-glow)" stroke-width="2.4"/>
+  <path d="M52.6 33.6 74 49.2 95.4 33.6" stroke="url(#e-glow)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="90.5" cy="31.2" r="5.4" fill="#FF6B4A"/>
+  <circle cx="90.5" cy="31.2" r="2.2" fill="#FFF4F1"/>
+  <text x="74" y="108" text-anchor="middle" fill="#FFF7F5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Email</text>
+  <text x="74" y="130" text-anchor="middle" fill="#FFB3A3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Write me</text>
+</svg>
