@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dani-vaibhav-portfolio.pages.dev" title="Open portfolio">
+  <a href="https://dani-vaibhav.is-a.dev/" title="Open portfolio">
     <img src="./assets/icons/portfolio.svg" width="132" height="150" alt="Portfolio — See the work"/>
   </a>
   <a href="https://www.linkedin.com/in/danivaibhav" title="Connect on LinkedIn">
@@ -84,7 +84,7 @@ Semantic search, vector embeddings, LLM-powered responses, HNSW indexing on pgve
 ### Let's Connect
 
 <p align="center">
-  <a href="https://dani-vaibhav-portfolio.pages.dev">
+  <a href="https://dani-vaibhav.is-a.dev/">
     <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/danivaibhav">
